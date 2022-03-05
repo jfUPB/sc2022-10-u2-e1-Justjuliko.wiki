@@ -1,4 +1,4 @@
-# Justificación del Examen 2
+# * Justificación del Examen 2
 
 ***
 Para resolver la primera función "**getArray**" tuve que crear dos entradas, una para el tamaño y otra para la entrada de datos, esto lo hice con el fgets para que quedara en un arreglo de caracteres, para luego convertir esos datos en integer haciendo uso de sscanf.
